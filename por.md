@@ -4,23 +4,35 @@ title: 婆
 permalink: /por/
 ---
 <style>
-  /* 左中右三欄並排設定 */
-  .review-columns {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr); /* 電腦版平分為左、中、右三等份 */
-    gap: 36px; /* 三欄之間的左右留白距離 */
-    margin-top: 25px;
+  /* 突破 Minima 主題原本的窄版限制，讓三欄有足夠空間平行展開 */
+  .wrapper {
+    max-width: 1150px !important;
   }
 
-  /* 手機版螢幕較窄時，自動變為上下排列，避免文字擠在一起 */
-  @media (max-width: 768px) {
+  /* 強制電腦版左、中、右三欄平行並排 */
+  .review-columns {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 25px;
+    width: 100%;
+  }
+
+  /* 確保左、中、右三個區塊各佔三分之一寬度 */
+  .review-col {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  /* 只有手機版（螢幕極窄時）才變回直立排列 */
+  @media (max-width: 650px) {
     .review-columns {
-      grid-template-columns: 1fr;
-      gap: 40px;
+      flex-direction: column !important;
     }
   }
 
-  /* 欄位標題（書籍、電影、Album） */
   .column-title {
     font-size: 18px;
     font-weight: bold;
@@ -30,12 +42,10 @@ permalink: /por/
     letter-spacing: 1px;
   }
 
-  /* 單筆心得區塊（控制每部作品之間的上下距離） */
   .review-entry {
     margin-bottom: 22px;
   }
 
-  /* 第一行：作品名、作者、評分 */
   .entry-header {
     font-weight: bold;
     color: #111111;
@@ -43,12 +53,11 @@ permalink: /por/
     line-height: 1.5;
   }
 
-  /* 第二行：評語（自動換到下一行） */
   .entry-comment {
     color: #555555;
     font-size: 14px;
     line-height: 1.6;
-    margin-top: 4px; /* 與上一行的微幅間距 */
+    margin-top: 4px;
   }
 </style>
 
