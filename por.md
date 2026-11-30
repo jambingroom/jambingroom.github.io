@@ -145,6 +145,16 @@ permalink: /por/
 <div class="item-title">〈感冒誌〉 韓麗珠 7/10</div>
 <div class="item-note">good try。</div>
 </div>
+
+<div class="item-box">
+<div class="item-title">《孟子荀子名句解讀》 賀遠寧 4/10</div>
+<div class="item-note">會明多啲孟旬嘅相似之處，補下常識。</div>
+</div>
+
+<div class="item-box">
+<div class="item-title">《墨子韓非子名句解讀》 賀遠寧 3/10</div>
+<div class="item-note">墨子都有儒家嗰啲重要價值嘅崇尚，信義等，但多了個愛。韓非子就感覺注重實際嘅意義多於人文價值。</div>
+</div>
 </td>
 
 <td>
