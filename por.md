@@ -155,6 +155,11 @@ permalink: /por/
 <div class="item-title">《墨子韓非子名句解讀》 賀遠寧 3/10</div>
 <div class="item-note">墨子都有儒家嗰啲重要價值嘅崇尚，信義等，但多了個愛。韓非子就感覺注重實際嘅意義多於人文價值。</div>
 </div>
+
+<div class="item-box">
+<div class="item-title">《海豹と雲》 北原白秋 5/10</div>
+<div class="item-note">入面有啲長詩尤其值得看。</div>
+</div>
 </td>
 
 <td>
@@ -242,6 +247,11 @@ permalink: /por/
 <div class="item-box">
 <div class="item-title">《Spiritual State》 Nujabes 6/10</div>
 <div class="item-note">still good to hear。</div>
+</div>
+
+<div class="item-box">
+<div class="item-title">《Vertigo Days》 The Norwist 4/10</div>
+<div class="item-note">無聲勝有聲。</div>
 </div>
 </td>
 </tr>
