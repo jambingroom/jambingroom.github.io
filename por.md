@@ -194,6 +194,11 @@ permalink: /por/
 <div class="item-title">《Climax》 Gaspar Noé 6/10</div>
 <div class="item-note">企硬，take嘢，衰硬。</div>
 </div>
+
+<div class="item-box">
+<div class="item-title">《akira》 大友克洋 8/10</div>
+<div class="item-note">往往經典，其實就係劇情垃圾，但係其他方面做到極端，芸能山城組 insane。</div>
+</div>
 </td>
 
 <td>
@@ -252,6 +257,11 @@ permalink: /por/
 <div class="item-box">
 <div class="item-title">《Vertigo Days》 The Norwist 4/10</div>
 <div class="item-note">無聲勝有聲。</div>
+</div>
+
+<div class="item-box">
+<div class="item-title">《友達がいました》 Trooper Salute 8/10</div>
+<div class="item-note">la do yo di yo do yo di yo o o o。</div>
 </div>
 </td>
 </tr>
